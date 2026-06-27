@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshPress Laundry Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- nav -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-brand">
+        <img src="Laundry-Logo-Graphics-6575434-1.jpg" alt="FreshPress logo" class="brand-logo">
+        <span class="brand-name">FreshPress</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <button class="nav-btn" aria-label="User account">My Account</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">&#9776;</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- hero -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Revitalize Your Clothes<br>with Expert</h1>
+        <h2>Laundry Services!</h2>
+        <p>From premium dry cleaning to swift wash and fold, we deliver care and convenience. Schedule a pickup and rediscover the freshness of your clothes today!</p>
+        <button class="hero-btn" id="bookbtn">Book a Service Today!</button>
+      </div>
+      <div class="hero-image">
+        <img src="image.jpg" alt="Clean, neatly folded laundry in a basket">
+      </div>
+    </section>
+
+    <!-- stats -->
+    <section class="stats-section">
+      <h2>Our Achievements</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Laundry Services</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">240+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">2+ Yrs</span>
+          <span class="stat-label">Experience</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- booking + cart -->
+    <section class="booking-section" id="services">
+
+      <!-- services list -->
+      <div class="services-panel">
+        <h2>Our Services</h2>
+        <p class="panel-subtitle">Select a service and click Add to Cart</p>
+        <hr>
+
+        <div class="service-row">
+          <span>Dry Cleaning — ₹200.00</span>
+          <button class="add-btn" data-name="Dry Cleaning" data-price="200">+ Add</button>
+        </div>
+        <div class="service-row">
+          <span>Wash &amp; Fold — ₹100.00</span>
+          <button class="add-btn" data-name="Wash & Fold" data-price="100">+ Add</button>
+        </div>
+        <div class="service-row">
+          <span>Ironing — ₹30.00</span>
+          <button class="add-btn" data-name="Ironing" data-price="30">+ Add</button>
+        </div>
+        <div class="service-row">
+          <span>Stain Removal — ₹500.00</span>
+          <button class="add-btn" data-name="Stain Removal" data-price="500">+ Add</button>
+        </div>
+        <div class="service-row">
+          <span>Leather &amp; Suede Cleaning — ₹999.00</span>
+          <button class="add-btn" data-name="Leather & Suede Cleaning" data-price="999">+ Add</button>
+        </div>
+        <div class="service-row">
+          <span>Wedding Dress Cleaning — ₹2800.00</span>
+          <button class="add-btn" data-name="Wedding Dress Cleaning" data-price="2800">+ Add</button>
+        </div>
+
+        <hr>
+        <p class="panel-note">Add services above, then fill in the form to book.</p>
+      </div>
+
+      <!-- cart and form -->
+      <div class="right-panel">
+
+        <div class="cart-box" id="cart-box">
+          <h2>Added Items</h2>
+          <table class="cart-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Service</th>
+                <th>Qty</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody id="cart-body">
+              <tr class="empty-row" id="empty-row">
+                <td colspan="4">No services added yet</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="cart-total">
+            <strong>Total: <span id="total-display">₹0</span></strong>
+          </div>
+        </div>
+
+        <div class="booking-form-box">
+          <h2>Book Now</h2>
+          <form id="booking-form" novalidate>
+            <div class="form-group">
+              <label for="fullname">Full Name</label>
+              <input type="text" id="fullname" placeholder="e.g. Rahul Sharma">
+              <span class="error-msg" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="e.g. rahul@email.com">
+              <span class="error-msg" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number (10 digits)</label>
+              <input type="tel" id="phone" placeholder="e.g. 9876543210" maxlength="10">
+              <span class="error-msg" id="phone-error"></span>
+            </div>
+            <span class="error-msg" id="cart-error"></span>
+            <button type="submit" id="submit-btn">Book Now</button>
+            <p class="success-msg" id="success-msg"></p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer id="contact">
+    <div class="features-bar">
+      <div class="feature">
+        <h3>Premium Services</h3>
+        <p>Elevate your wardrobe with our dry cleaning.</p>
+      </div>
+      <div class="feature">
+        <h3>Quick Support</h3>
+        <p>Prompt solutions to ensure smooth service.</p>
+      </div>
+      <div class="feature">
+        <h3>Hassle-Free Delivery</h3>
+        <p>Easy pickup and delivery at your schedule.</p>
+      </div>
+      <div class="feature">
+        <h3>Affordable Prices</h3>
+        <p>Excellent care without breaking the bank.</p>
+      </div>
+    </div>
+
+    <div class="newsletter">
+      <div class="newsletter-text">
+        <h2>Subscribe to our Newsletter</h2>
+      </div>
+      <div class="newsletter-form">
+        <div class="nl-field">
+          <input type="text" id="nl-name" placeholder="Full name">
+          <span class="nl-error" id="nl-name-error"></span>
+        </div>
+        <div class="nl-field">
+          <input type="email" id="nl-email" placeholder="Email address">
+          <span class="nl-error" id="nl-email-error"></span>
+        </div>
+        <button id="nl-btn">Subscribe</button>
+      </div>
+      <p class="nl-success" id="nl-success"></p>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-col">
+        <h3>FreshPress</h3>
+        <p>Professional laundry care<br>delivered to your door.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <p><a href="#about">About Us</a></p>
+        <p><a href="#contact">Contact Us</a></p>
+        <p><a href="#">Privacy Policy</a></p>
+        <p><a href="#">Terms of Use</a></p>
+        <p><a href="#">Refund Policy</a></p>
+      </div>
+      <div class="footer-col" id="about">
+        <h4>Contact</h4>
+        <p>mail@freshpress.com</p>
+        <p>+91 98765 43210</p>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <p>Facebook</p>
+        <p>Twitter</p>
+        <p>Instagram</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- emailjs cdn -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
